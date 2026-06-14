@@ -11,7 +11,7 @@ I like taking problems from framing all the way through implementation and evalu
 
 ## 🚀 Featured Projects
 
-**[KnowledgeX](https://github.com/chaturbandaru/KnowledgeX)** 🏆 — Reciprocal skill-exchange platform that matches learners and teachers with a two-layer engine: a Google Gemma LLM normalizes free-form skill descriptions, then OpenAI embeddings rank matches by cosine similarity. *Won Best Research Award at CMU NexHacks.*
+**[KnowledgeX](https://github.com/chaturbandaru/KnowledgeX)**  — Reciprocal skill-exchange platform that matches learners and teachers with a two-layer engine: a Google Gemma LLM normalizes free-form skill descriptions, then OpenAI embeddings rank matches by cosine similarity. 
 `Python` · `FastAPI` · `React` · `OpenAI Embeddings` · `Google Gemma` · `MongoDB Atlas`
 
 **[ManuscriptMemoryEngine](https://github.com/chaturbandaru/ManuscriptMemoryEngine)** — Coherence backend that keeps LLM-generated novels consistent across hundreds of chapters using a Neo4j knowledge graph, hybrid retrieval, and a two-tier validation gate.
@@ -20,7 +20,7 @@ I like taking problems from framing all the way through implementation and evalu
 **[HealthApp — Cardiovascular Risk Prediction](https://github.com/chaturbandaru/HealthApp)** — End-to-end ML system predicting cardiovascular risk by fusing live Wear OS sensor data with user health metrics, served to an Android app.
 `XGBoost` · `Scikit-learn` · `FastAPI` · `Kotlin` · `Wear OS`
 
-I've also built a **YOLOv8-based smart traffic-light system** (adaptive signal timing from live video) and a **distributed housing-price prediction pipeline** on Spark & Dask — repos coming soon.
+I've also built a **YOLOv8-based smart traffic-light system** (adaptive signal timing from live video) and a **distributed housing-price prediction pipeline** on Spark & Dask.
 
 ## 🧰 Tech Stack
 
